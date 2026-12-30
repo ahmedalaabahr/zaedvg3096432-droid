@@ -15,6 +15,7 @@ I am currently building my programming foundation with **C++** and learning **Ob
 
 | Repository | What it contains |
 | --- | --- |
+| [C# Arena](https://csharp-arena-platform.vercel.app/) | An Arabic platform for learning C#, built with Next.js (live site). |
 | [unimate](https://github.com/zaedvg3096432-droid/unimate) | A bilingual (Arabic/English) Flutter app for schedules, tasks, notes, habits, and attendance. |
 | [my-college-routine](https://github.com/zaedvg3096432-droid/my-college-routine) | An Android college routine app built with React and Capacitor, covering schedules, tasks, habits, reminders, notes, and student utilities. [Live demo](https://zaedvg3096432-droid.github.io/my-college-routine/) |
 | [educational-project](https://github.com/zaedvg3096432-droid/educational-project) | An Academic Hub dashboard and backend concept with course management, resource review, analytics, and authentication examples. |
