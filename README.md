@@ -15,10 +15,10 @@ I am currently building my programming foundation with **C++** and learning **Ob
 
 | Repository | What it contains |
 | --- | --- |
+| [unimate](https://github.com/zaedvg3096432-droid/unimate) | A bilingual (Arabic/English) Flutter app for schedules, tasks, notes, habits, and attendance. |
 | [my-college-routine](https://github.com/zaedvg3096432-droid/my-college-routine) | An Android college routine app built with React and Capacitor, covering schedules, tasks, habits, reminders, notes, and student utilities. |
 | [educational-project](https://github.com/zaedvg3096432-droid/educational-project) | An Academic Hub dashboard and backend concept with course management, resource review, analytics, and authentication examples. |
 | [void-navigation](https://github.com/zaedvg3096432-droid/void-navigation) | A TypeScript web experiment exploring responsive navigation, motion, and a cosmic-minimalist visual direction. |
-| [mobile-first-Arabic](https://github.com/zaedvg3096432-droid/mobile-first-Arabic) | A work-in-progress space for a mobile-first Arabic interface concept. |
 
 ## Learning roadmap
 
